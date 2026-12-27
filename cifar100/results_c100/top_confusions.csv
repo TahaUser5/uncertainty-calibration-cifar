@@ -1,0 +1,16 @@
+true class,predicted as,count (of 100)
+oak_tree,maple_tree,19
+otter,seal,15
+seal,otter,14
+man,boy,14
+maple_tree,oak_tree,14
+woman,girl,14
+boy,man,13
+baby,boy,13
+girl,woman,12
+pine_tree,oak_tree,12
+worm,snake,11
+boy,girl,11
+girl,boy,11
+lizard,snake,11
+bear,beaver,11

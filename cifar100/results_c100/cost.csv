@@ -1,0 +1,5 @@
+,Forward passes / image,"Test inference (s, 10k imgs)",Training time (min),Models to store
+CNN,1,1.0,9.62,1
+CNN + TS,1,1.0,9.62,1
+MC Dropout,30,30.38,10.31,1
+Deep Ensemble,5,5.02,50.71,5
